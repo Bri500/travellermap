@@ -8,6 +8,8 @@
     <Allegiance Code="Na">Non-aligned World</Allegiance>
     <Allegiance Code="Se">Selenic Empire</Allegiance>
     <Allegiance Code="Br">Baroni Empire</Allegiance>
+    <Allegiance Code="Kj">Kingdom of Jorad</Allegiance>
+    <Allegiance Code="Vn">Verayan Dominion</Allegiance>
     <Allegiance Code="Te">Reformed Terran Empire</Allegiance>
   </Allegiances>
   <Subsectors>
@@ -29,13 +31,15 @@
     <Subsector Index="P">Dawn</Subsector>
   </Subsectors>
   <Labels>
-
+     <Label Hex="0712" Color="#FFCC00" Wrap="false">Kingdom of Jorad</Label>
+     <Label Hex="0213" Color="#FFCC00" Wrap="false">Verayan Dominion</Label>
   </Labels>
   <Borders>
-
+     <Border Color="Blue" LabelPosition="0713">0812 0813 0814 0813 0812</Border>
+     <Border Color="Maroon" LabelPosition="0213">0812 0813 0814 0813 0812</Border>
   </Borders>
   <Regions>
-    <Region Color="DarkBlue" LabelPosition="1619">1320 1419 1519 1618 1617 1616 1617 1718 1719 1819 1820 1720 1619 1520 1521 1420 1321 1320</Region>
+    
   </Regions>
   <Routes>
 
